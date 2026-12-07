@@ -1,0 +1,6 @@
+.DS_Store
+*.nii
+*.nii.gz
+*.log
+slurm-*.out
+inputs_ants.txt
